@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "LLM Chat Exporter",
+  "version": "1.0",
+  "description": "Extracts chat history from ChatGPT and Gemini shared links into a text format.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
